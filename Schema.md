@@ -27,3 +27,19 @@
 * `artist_id` references `users`
 * index on `artist_id`
 
+## `comments`
+| column name        | data type | details                        |
+|--------------------|-----------|--------------------------------|
+| `id`               | integer   | not null, primary key          |
+| `body`             | string    | not null                       |
+| `user_id`          | integer   | not null, indexed, foreign key |
+| `song_id`          | integer   | not null, indexed, foreign key |
+| `parent_comment_id | integer   | not null, indexed, foreign key |
+| created_at         | datetime  | not null                       |
+| updated_at         | datetime  | not null                       |
+* `user_id` references `users`
+* `song_id` references `songs`
+* `parent_comment_id` self-references `comments`
+* index on `user_id`
+* index on `song_id`
+* index on `parent_comment_id`
