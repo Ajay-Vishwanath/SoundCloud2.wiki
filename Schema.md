@@ -21,6 +21,7 @@
 | `title`     | string    | not null, indexed              |
 | `length`    | integer   | not null                       |
 | `artist_id` | integer   | not null, indexed, foreign key |
+| `genre`     | string    | not null                       |
 | `audio`     | binary    | not null                       |
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
