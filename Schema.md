@@ -16,16 +16,17 @@
 * index on `session_token, unique: true`
 
 ## `songs`
-| column name | data type | details                        |
-|-------------|-----------|--------------------------------|
-| `id`        | integer   | not null, primary key          |
-| `title`     | string    | not null, indexed              |
-| `length`    | integer   | not null                       |
-| `artist_id` | integer   | not null, indexed, foreign key |
-| `genre`     | string    | not null                       |
-| `audio`     | binary    | not null                       |
-| created_at  | datetime  | not null                       |
-| updated_at  | datetime  | not null                       |
+| column name   | data type | details                        |
+|---------------|-----------|--------------------------------|
+| `id`          | integer   | not null, primary key          |
+| `title`       | string    | not null, indexed              |
+| `length`      | integer   | not null                       |
+| `artist_id`   | integer   | not null, indexed, foreign key |
+| `genre`       | string    | not null                       |
+| `description` | string    |                                |
+| `audio`       | binary    | not null                       |
+| created_at    | datetime  | not null                       |
+| updated_at    | datetime  | not null                       |
 * `artist_id` references `users`
 * index on `artist_id`
 
