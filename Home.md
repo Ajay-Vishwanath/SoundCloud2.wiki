@@ -1,4 +1,4 @@
-Welcome to the SoundCloud2 wiki. SoundCloud2, aptly named, is a clone of the popular music and audio sharing website [SoundCloud](soundcloud.com). 
+Welcome to the SoundCloud2 wiki. SoundCloud2, aptly named, is a clone of the popular music and audio sharing website [SoundCloud](https://soundcloud.com). 
 
 ***
 
