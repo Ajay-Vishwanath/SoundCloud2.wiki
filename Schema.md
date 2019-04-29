@@ -38,8 +38,8 @@
 | `user_id`          | integer   | not null, indexed, foreign key |
 | `song_id`          | integer   | not null, indexed, foreign key |
 | `parent_comment_id | integer   | not null, indexed, foreign key |
-| created_at         | datetime  | not null                       |
-| updated_at         | datetime  | not null                       |
+| `created_at`         | datetime  | not null                       |
+| `updated_at`         | datetime  | not null                       |
 * `user_id` references `users`
 * `song_id` references `songs`
 * `parent_comment_id` self-references `comments`
