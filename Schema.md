@@ -25,8 +25,8 @@
 | `genre`       | string    | not null                       |
 | `description` | string    |                                |
 | `audio`       | binary    | not null                       |
-| created_at    | datetime  | not null                       |
-| updated_at    | datetime  | not null                       |
+| `created_at`    | datetime  | not null                       |
+| `updated_at`    | datetime  | not null                       |
 * `artist_id` references `users`
 * index on `artist_id`
 
