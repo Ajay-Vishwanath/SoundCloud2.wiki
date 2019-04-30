@@ -20,22 +20,22 @@
    * `SessionForm`
 
 ### Users
-* `/users/:id
-   * UserShow
-*`/users/:id/songs`
-   * UserSongIndex
-     * UserSongIndexItem
+* `/users/:id`
+  * `UserShow`
+* `/users/:id/songs`
+  * `UserSongIndex`
+    * `UserSongIndexItem`
 
 ### Songs
 * `/songs/:id`
-   * SongShow
-     * CommentContainer
-       * CommentsIndex
-       * CommentsForm
+   * `SongShow`
+    * `CommentContainer`
+      * `CommentsIndex`
+      * `CommentsForm`
 
 ### Misc
 * `/upload`
-    * SongForm
+    * `SongForm`
 * `/stream`
-    * UsersFollowingSongIndex
+    * `UsersFollowingSongIndex`
 
