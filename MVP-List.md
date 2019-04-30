@@ -23,7 +23,6 @@
 ### 5. Comments (1 day)
 * Users can post comments on songs
 * Users can delete their own comments 
-
 * Users can reply to other comments 
 * Style Comments Page 
 
